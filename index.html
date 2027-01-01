@@ -304,7 +304,7 @@
   }
 
   /* Sections */
-  section { padding: 64px 0; }
+  section { padding: 44px 0; }
   .sec-head { margin-bottom: 28px; }
   .sec-head h2 {
     font-size: 27px;
@@ -782,7 +782,7 @@
     .trust-grid { grid-template-columns: repeat(4, 1fr); }
     .trust-item { padding: 24px 16px; }
     .trust-num { font-size: 22px; }
-    section { padding: 88px 0; }
+    section { padding: 56px 0; }
     .sec-head h2 { font-size: 36px; }
     .values-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .pricing-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -805,10 +805,8 @@
       <span class="brand-sub">인덕원점</span>
     </a>
     <nav class="nav-links">
-      <a href="#why">소개</a>
       <a href="#pricing">요금 안내</a>
       <a href="#space">공간 안내</a>
-      <a href="#process">계약 절차</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#contact">오시는 길</a>
     </nav>
@@ -862,38 +860,6 @@
     </div>
   </div>
 </div>
-
-<section id="why">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>첫 사업을 시작할 때, 왜 SPACESK일까요?</h2>
-      <p>가격만 싼 주소지가 아니라, 실제로 운영되는 믿을 수 있는 오피스입니다.</p>
-    </div>
-    <div class="values-grid">
-      <div class="val-card reveal">
-        <div class="val-num">01</div>
-        <div>
-          <h3>실제 운영되는 13층 정식 오피스</h3>
-          <p>주소만 빌려주는 유령 사무실이 아닙니다. 상주 입주사가 일하는 13층 공유오피스로 우편물 수령부터 6인 미팅룸 이용까지 가능합니다.</p>
-        </div>
-      </div>
-      <div class="val-card reveal">
-        <div class="val-num">02</div>
-        <div>
-          <h3>명확하고 투명한 계약 조건</h3>
-          <p>보증금이나 숨겨진 추가 비용 없이, 업종·기간에 맞는 오픈 특가 조건을 친절하게 안내해 드립니다.</p>
-        </div>
-      </div>
-      <div class="val-card reveal">
-        <div class="val-num">03</div>
-        <div>
-          <h3>방문 없이 10분 당일 전자계약</h3>
-          <p>업종 가능 여부를 먼저 꼼꼼히 확인한 뒤, 법인계좌 이체와 위드싸인 전자계약으로 휴대폰에서 당일 계약이 끝납니다.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="pricing-wrap" id="pricing">
   <div class="container">
@@ -1009,8 +975,8 @@
         <div class="gal-img-wrap"><img src="img/security.jpg" alt="KT 텔레캅 보안 출입" loading="lazy"></div>
         <div class="gal-cap"><strong>KT 텔레캅 보안</strong><span>24시간 지문 출입 통제</span></div>
       </button>
-      <button class="gal-card reveal" data-cat="facility" data-title="커피바 · 편의 시설" data-src="img/coffee.jpg">
-        <div class="gal-img-wrap"><img src="img/coffee.jpg" alt="커피바 편의 시설" loading="lazy"></div>
+      <button class="gal-card reveal" data-cat="facility" data-title="커피바 · 편의 시설" data-src="img/coffee.jpg?v=2">
+        <div class="gal-img-wrap"><img src="img/coffee.jpg?v=2" alt="커피바 편의 시설" loading="lazy"></div>
         <div class="gal-cap"><strong>커피바 · 음료존</strong><span>정수기 · 커피머신 · 다과</span></div>
       </button>
     </div>
@@ -1034,96 +1000,6 @@
             <strong>메인 라운지 투어</strong>
             <span>소파존 · 음료 냉장고 · 리셉션 분위기</span>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="service">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>제공 서비스</h2>
-      <p>업무에 집중하실 수 있도록 필요한 기본 인프라를 깔끔하게 갖췄습니다.</p>
-    </div>
-    <div class="svc-grid">
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        <strong>KT 텔레캅 보안</strong>
-        <p>지문 출입 통제와 CCTV로 24시간 안전하게 관리됩니다.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
-        <strong>우편물 카톡 알림</strong>
-        <p>등기·일반 우편물 도착 시 카카오톡으로 즉시 안내합니다.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
-        <strong>6인 미팅룸 무료</strong>
-        <p>거래처 미팅이 필요할 때 사전 예약으로 편하게 쓰세요.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h6"/></svg>
-        <strong>당일 비대면 계약</strong>
-        <p>방문 없이 위드싸인 전자계약으로 휴대폰에서 완료됩니다.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <strong>24시간 자유 출입</strong>
-        <p>상주 입주사는 주말·야간 제약 없이 출입 가능합니다.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 8h1a4 4 0 010 8h-1"/><path d="M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8z"/></svg>
-        <strong>라운지 · 커피바</strong>
-        <p>정수기, 커피머신, 소파 휴게공간을 자유롭게 이용합니다.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-        <strong>복합기 OA존</strong>
-        <p>인쇄·스캔·복사 등 기본 사무 업무를 한곳에서 처리합니다.</p>
-      </div>
-      <div class="svc-card reveal">
-        <svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 7h20v12H2z"/><path d="M16 13h2M6 11h6"/></svg>
-        <strong>세금계산서 발행</strong>
-        <p>법인계좌 이체 후 전자세금계산서·현금영수증을 발행합니다.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="process-wrap" id="process">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>비대면 당일 계약 4단계</h2>
-      <p>휴대폰 하나로 10분이면 사업자등록 주소지 준비가 끝납니다.</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal">
-        <div class="step-num">1</div>
-        <div>
-          <strong>간단 상담</strong>
-          <p>개인/법인 여부와 등록하실 업종, 희망 기간을 확인합니다.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">2</div>
-        <div>
-          <strong>이체 및 증빙</strong>
-          <p>법인계좌 이체 후 전자세금계산서 또는 현금영수증을 발행합니다.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">3</div>
-        <div>
-          <strong>전자계약 서명</strong>
-          <p>위드싸인으로 계약서를 발송해 당일 비대면 서명을 마칩니다.</p>
-        </div>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">4</div>
-        <div>
-          <strong>사업자등록 진행</strong>
-          <p>발급된 계약서로 홈택스 또는 세무서에서 등록을 진행합니다.</p>
         </div>
       </div>
     </div>
