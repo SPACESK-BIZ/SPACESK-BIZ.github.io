@@ -728,6 +728,15 @@
     justify-content: center;
   }
 
+  /* Small phones: keep the enlarged header inside the screen */
+  @media (max-width: 479px) {
+    .container.nav { gap: 8px; }
+    .brand { gap: 6px; }
+    .brand-en { font-size: 24px; }
+    .brand-sub { font-size: 14px; }
+    .nav-call { font-size: 14px; padding: 10px 16px; }
+  }
+
   /* Desktop / Wide */
   @media (min-width: 768px) {
     .nav { height: 78px; }
