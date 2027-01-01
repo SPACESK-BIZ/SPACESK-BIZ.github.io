@@ -284,13 +284,13 @@
   }
   .trust-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: 1px;
     background: var(--line);
   }
   .trust-item {
     background: var(--surface);
-    padding: 7px 10px 8px;
+    padding: 8px 14px 9px;
     text-align: center;
   }
   .trust-num {
@@ -299,6 +299,7 @@
     line-height: 1.3;
     color: var(--navy);
     letter-spacing: -0.025em;
+    word-break: keep-all;
   }
   .trust-num.gold { color: #9c7233; }
   .trust-label {
@@ -689,9 +690,9 @@
     .hero-actions { gap: 10px; margin-bottom: 16px; }
     .hero-actions .btn { min-height: 46px; padding: 0 22px; font-size: 14.5px; border-radius: 12px; }
     .hero-slide-label { font-size: 12px; }
-    .trust-grid { grid-template-columns: repeat(4, 1fr); }
+    .trust-grid { grid-template-columns: repeat(3, 1fr); }
     .trust-item { padding: 13px 16px 14px; }
-    .trust-num { font-size: 20px; }
+    .trust-num { font-size: 19px; }
     .trust-label { font-size: 12.5px; }
     section { padding: 44px 0; }
     .sec-head { margin-bottom: 20px; }
@@ -791,19 +792,15 @@
   <div class="container" style="padding:0;">
     <div class="trust-grid">
       <div class="trust-item">
-        <div class="trust-num gold">월 1.5만~</div>
-        <div class="trust-label">개인 비상주 (12개월 · VAT 별도)</div>
+        <div class="trust-num gold">2인실 크기의 1인실</div>
+        <div class="trust-label">여유로운 프라이빗 독립 공간</div>
       </div>
       <div class="trust-item">
-        <div class="trust-num">무보증금</div>
-        <div class="trust-label">6개월 · 12개월 선택</div>
+        <div class="trust-num">지식산업센터 혜택</div>
+        <div class="trust-label">대규모 지식산업센터 인프라 그대로</div>
       </div>
       <div class="trust-item">
-        <div class="trust-num">KT 텔레캅</div>
-        <div class="trust-label">24시간 지문 출입 보안</div>
-      </div>
-      <div class="trust-item">
-        <div class="trust-num">당일 완료</div>
+        <div class="trust-num">비상주 당일 완료</div>
         <div class="trust-label">위드싸인 비대면 전자계약</div>
       </div>
     </div>
