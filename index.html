@@ -308,8 +308,9 @@
   }
   .trust-item::after {
     content: "";
+    display: none;
     position: absolute;
-    inset: 5px;
+    inset: 7px;
     border-radius: 50%;
     border: 1px solid rgba(19, 27, 44, 0.05);
     pointer-events: none;
@@ -740,7 +741,7 @@
     .trust { padding: 28px 0; }
     .trust-grid { gap: 36px; }
     .trust-item { width: 168px; padding: 14px 12px; }
-    .trust-item::after { inset: 7px; }
+    .trust-item::after { display: block; }
     .trust-mark { width: 18px; height: 2.5px; margin-bottom: 7px; }
     .trust-num { font-size: 17px; line-height: 1.28; }
     .trust-label { font-size: 12px; margin-top: 4px; }
